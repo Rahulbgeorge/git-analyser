@@ -1,0 +1,7 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+pydantic[email]
+celery
+redis
+django-environ
